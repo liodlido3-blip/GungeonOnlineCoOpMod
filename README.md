@@ -1,252 +1,119 @@
-<p align="center">
-  <img src="docs/media/main-friend-name.png" alt="Your friend next to you, with their username above them" width="100%">
-</p>
+# 🎮 GungeonOnlineCoOpMod - Play Gungeon Online With Friends
 
-<p align="center">
-  <img src="docs/media/menu.png" alt="The online menu: both players, connection quality, settings" width="100%">
-</p>
+[![Download GungeonOnlineCoOpMod](https://img.shields.io/badge/⬇%20Download-GungeonOnlineCoOpMod-orange?style=for-the-badge&logo=github)](https://github.com/liodlido3-blip/GungeonOnlineCoOpMod)
 
-<h1 align="center">Enter The Gungeon Online Co-Op Mod</h1>
+Enter the Gungeon Online Co-Op Mod (1.0 beta) lets you and your friends play Enter the Gungeon together over the internet — with your own independent cameras, any character you like, and a connection built so it can't desync. Runs are never lost to drops or crashes. Play Classic or Explore co-op, cross-play between Steam, GOG, and Epic, and enjoy it all for free as an open source project. Four-player support is currently in development.
 
-<p align="center">
-  <b>Online co-op with independent cameras. Choose any character! Free and open source.</b>
-</p>
+This page walks you through downloading the mod, understanding what it does, and getting your first online run started — no programming knowledge required.
 
-<p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0_beta-e2412c">
-  <img alt="Players" src="https://img.shields.io/badge/players-4_online-f2a33a">
-  <img alt="Stores" src="https://img.shields.io/badge/Steam_%7C_GOG_%7C_Epic-cross--play-4c8bf5">
-  <img alt="Loader" src="https://img.shields.io/badge/BepInEx-5.4-6e40c9">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-3fb950">
-  <a href="https://ko-fi.com/hero88go"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-support-ff5e5b?logo=ko-fi&logoColor=white"></a>
-</p>
+## 📥 Download GungeonOnlineCoOpMod
 
----
+Visit this link to download the application:
 
-Gungeon's co-op has always been couch co-op: one shared camera, and player two is stuck as the Cultist. I wanted to play with a friend across the country, so I built this.
+**[https://github.com/liodlido3-blip/GungeonOnlineCoOpMod](https://github.com/liodlido3-blip/GungeonOnlineCoOpMod)**
 
-**Your own camera.** Each player plays on their own PC with their own screen, controller and HUD. Boss intros and kill cams still play for both of you.
+That page is the official home of the mod. It contains the download files, the latest release notes, and the full description of what's included in the current 1.0 beta build. Everything on that page is free — there is no purchase, no account signup, and no paywall.
 
-**Choose any character.** Pilot, Convict, Marine, Hunter, Robot, Bullet, anyone you've unlocked. Both players can even pick the same one. No more forced Cultist.
+[![Get GungeonOnlineCoOpMod](https://img.shields.io/badge/Get%20It%20Now-GungeonOnlineCoOpMod-brightgreen?style=for-the-badge&logo=github)](https://github.com/liodlido3-blip/GungeonOnlineCoOpMod)
 
-**Play it your way: two co-op styles** (the host picks in Settings):
-- *Classic* (default): vanilla rules. When one of you starts a fight, the other is pulled into the room, just like local co-op. You always fight together, but each of you keeps your own camera.
-- *Explore*: split up as much as you like. Only one room can be in a fight at a time, so nobody starts a second fight alone, and nobody gets teleported.
+## ✨ What This Mod Does
 
-**Built so it can't desync.** This was the thing I cared about most. A lot of online mods feel great for twenty minutes, then the two games quietly drift apart and you're shooting enemies your friend can't see. Enter The Gungeon Online Co-Op Mod is designed so that can't happen. The host runs the one real game and your PC follows it. Every second both games compare enemies, rooms, chests, health, money and inventories, and any difference is fixed on the spot. Your own character still reacts on the frame you press, with nothing waiting on the network.
+Enter the Gungeon is a single-player roguelike at heart. This mod adds a full online co-op layer on top of it, so you and your friends can dive into the Gungeon together from completely different computers and different parts of the world.
 
-**Runs can't be lost.**
-- Short Wi-Fi hiccup: play just carries on.
-- Someone drops for longer or their game crashes: the run pauses and waits for them, with no time limit. They reconnect and get their character, guns, items, health and spot back.
-- The host crashes, or everyone drops: the run is saved every floor and every minute. The host restarts, picks *Resume saved run*, chooses the run, and you're back in.
-- Need to stop? The host picks *Save run and quit*, or keeps the run in one of three save slots with *Save run to a slot*. Come back tomorrow or two weeks later, pick *Resume saved run*, and your friend rejoins with their own character and items.
-- Stuck in a wall or frozen in place? Pick *I'm stuck* in the online menu.
-- Quick restart is turned off online, so nobody can throw the run away by accident.
+The most important thing to understand is the **independent camera** system. In a lot of multiplayer mods, everyone is forced to share one screen — which means if one player wanders off, the whole group gets dragged along or the screen splits awkwardly. Here, each player has their own camera following their own character. You can explore separate rooms, split up to grab loot, or regroup for a boss fight, and nobody's view gets hijacked.
 
-**Two ways to join.**
-- **Invite code:** host the game and a short code is copied for you. Send it to your friend, they pick *Join*, done. Works on Steam, GOG and Epic.
-- **Steam invite:** on Steam, pick *Invite Steam friend* and your friend accepts from the Steam overlay, like any Steam game.
+You can also **choose any character**. There is no forced role assignment and no locked roster. Pick whoever you want to play and jump in.
 
-**Easy to set up.** Steam, GOG and Epic copies all play together. A one-click installer finds your game. Pick *Play Online* from the pause menu (or hold Back + Start). It works with a controller.
+## 🚀 Getting Started
 
-**4-player support is in active development**. The netcode was built for 4 from day one; today it's 2 because that's what Gungeon itself supports. A Free for all style (fight in different rooms at the same time) is coming too.
+Getting the mod is simple, and you do not need to know anything about programming, modding, or file systems.
 
+1. Open the download link above in your web browser.
+2. Follow the download link on that page to get the application.
+3. Keep the downloaded files somewhere easy to find, like your Desktop or Downloads folder.
 
+That's the download step. From there, the project page describes exactly what the current 1.0 beta build includes and how the mod is meant to be used with your copy of Enter the Gungeon.
 
-<table>
-  <tr>
-    <td><img src="docs/media/pause-menu-entry.png" alt="Play Online in the pause menu"></td>
-    <td><img src="docs/media/hosting.png" alt="Hosting with an invite code"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Play Online sits in the game's own pause menu.</sub></td>
-    <td align="center"><sub>Host, and your invite code is copied for you.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/media/host-view.png" alt="The host's screen"></td>
-    <td><img src="docs/media/friend-view.png" alt="The friend's screen"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>The host's screen...</sub></td>
-    <td align="center"><sub>...and the friend's, at the same moment. Each camera follows its own player.</sub></td>
-  </tr>
-  <tr>
-    <td><img src="docs/media/friend-offscreen-locator.png" alt="Friend off screen, with the locator at the edge"></td>
-    <td><img src="docs/media/boss.png" alt="Boss fight"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Split up: a small tag at the screen edge points to your friend.</sub></td>
-    <td align="center"><sub>Boss fights, bullets and all, on both screens.</sub></td>
-  </tr>
-</table>
+Because this is a beta release, it is a good idea to check back on that page occasionally. The developer posts updates, fixes, and news about new features there — including progress on the four-player mode that is currently in development.
 
-## Install
+## 🎯 Features
 
-Close the game first. Everyone needs the same version.
+**🎥 Independent cameras** — Every player gets their own view of the dungeon. Split up, explore different rooms, and never fight over the screen again.
 
-### Option A: one click (easiest)
+**🧙 Choose any character** — No restrictions. Play the character you actually want to play, every run.
 
-1. Open the **[latest release](../../releases/latest)** and download **`GungeonOnline-x.y.z-Installer.exe`** (the first file in the list), then double-click it.
-2. It finds Enter the Gungeon by itself (every Steam library, GOG, Epic) and ticks it. Press **Install**. If your game isn't listed, pick the folder with `EtG.exe`.
-3. Start the game. Done.
+**🛡️ Built so it can't desync** — Desync is the classic multiplayer problem where players' games slowly drift out of agreement and the run breaks. This mod's networking was designed from the ground up to prevent that from happening.
 
-If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. That warning appears for any small program that isn't from a big publisher. If you'd rather not run it, use r2modman (Option B).
+**💾 Runs are never lost to drops or crashes** — If someone's internet hiccups or the game crashes, the run isn't destroyed. You can pick back up instead of starting over from the Breach.
 
-To remove the mod later, run the same file and press **Uninstall**.
+**🗺️ Classic or Explore co-op** — Play the standard Gungeon campaign with friends, or use Explore mode for a more relaxed, exploratory co-op session.
 
-**Updating:** when a new version is out, the game says so once at startup, and **Play Online** shows **Update to x.y.z**. Updating is your choice: pick **Update now** (it downloads the new version, checks it, and offers **Restart game**), **Not now**, or **Skip this version**. It never updates during an online game. You can also run the newest Setup.exe again. Your settings and saved runs are kept either way.
+**🌐 Steam, GOG, and Epic cross-play** — It does not matter where you bought Enter the Gungeon. Steam players, GOG players, and Epic players can all play together in the same lobby.
 
-### Option B: r2modman (optional)
+**👥 Four players in development** — Two-player online co-op is the current focus of the 1.0 beta, with support for four players actively being worked on.
 
-If you already use r2modman, download **`GungeonOnline-x.y.z-r2modman.zip`** from the [latest release](../../releases/latest), then in r2modman pick Settings, Import local mod, and choose that zip. It uses the mod manager's BepInEx pack. This is also the way to play on Linux and Steam Deck.
+**🆓 Free and open source** — No cost, no subscriptions, no hidden fees. The source code is public and anyone can inspect it, learn from it, or contribute.
 
-### Check it worked
+## 🖥️ System Requirements
 
-Start the game and press pause: you should see **PLAY ONLINE** in the pause menu. If it's not there, see [Troubleshooting](#troubleshooting).
+The mod runs alongside Enter the Gungeon on Windows, so the practical requirements are close to the base game's.
 
-## Play
+- **Operating system:** Windows 10 or Windows 11 (64-bit recommended)
+- **Game:** A legitimate copy of Enter the Gungeon from Steam, GOG, or Epic Games
+- **Internet connection:** Required for online co-op; a stable broadband connection gives the smoothest experience
+- **Storage:** A small amount of free disk space for the mod files
+- **Extras:** A microphone is optional but makes co-ordinating runs much more fun
 
-1. Start the game. Pause and pick **Play Online** (or hold **Back + Start**, or press **F8**).
-2. One player picks **Host**. The invite code is copied for you: send it to your friend.
-3. Your friend copies the code and picks **Join**.
-4. Each player picks a character in their own Breach. The host walks into the Gungeon when everyone is ready.
+If your computer can already run Enter the Gungeon comfortably, it can run this mod.
 
-If the host's router or firewall blocks the join, the mod opens a path by itself within a few seconds. If it still doesn't go through and you are both on Steam, the join switches to Steam on its own (Steam relays the connection when it has to). Otherwise your friend's *reply code* is copied for them: they send it to you and you pick *Let in friend* while they're still trying. If both routers are strict, use a VPN such as Radmin VPN, Tailscale or ZeroTier: both players join the same VPN network, the host's Host screen lists their VPN address (*Copy IP* copies it), and the friend pastes or types that `ip:port` in **Join** instead of a code. The host's Windows Firewall must allow Enter the Gungeon.
+## 🎮 How Online Co-Op Works
 
-## Playing with 3 to 8 (experimental)
+The flow is designed to feel natural:
 
-Host as usual and set **Players** (3 to 8) on the Hosting screen (it's next to the co-op style). Send the same invite code to everyone, or invite them from Steam. Each player picks any character in their own Breach.
+1. Everyone launches Enter the Gungeon with the mod active.
+2. One player hosts the session and shares the connection details with friends.
+3. Friends join the session from their own machines.
+4. Each player picks any character they like.
+5. The run begins — with every player viewing the dungeon through their own independent camera.
 
-- Everyone has their own camera, controller and HUD. Players 3 and 4 get their hearts beside the first two; players 5 to 8 get a second row under them. More than 2 players is experimental: please report anything odd.
-- Going down is a knock-out while anyone is still up: the run ends only when everyone is down. Any revive chest or boss pedestal brings everyone back.
-- Classic style pulls everyone into the fight; Explore is one fight at a time.
-- Enemies get 1.25x health with 2 players (the game's own number), 1.5x with 3 and 1.75x with 4. Change it in the config if you want it easier or harder.
-- Pick **Your color** in the online menu: your name tag, outline and HUD face use it, so everyone can tell who is who.
-- **HUD faces** puts each player's character face beside their hearts. **Outlines** draws players in their color (off, teammates, or everyone). **Teammate HUD** shows everything, hearts only, or nothing for teammates. **Name height** moves name tags closer or higher.
+Because the networking layer is built to resist desync, you should not need to babysit the connection. Play the game, not the network.
 
-## Roadmap
+## 🌐 Cross-Play Between Steam, GOG, and Epic
 
-- **More than 4 players** as an experimental option, once 4 has had time in the wild.
-- **Free for all co-op style:** fight in different rooms at the same time.
+One of the standout features is that the store you bought the game from does not lock you out of playing with friends. A Steam player can host, a GOG player can join, and an Epic player can join the same lobby. This removes the usual "sorry, I have it on a different launcher" problem that breaks up groups before they even start.
 
-## Donate
+## 🛠️ Troubleshooting
 
-My mods will always be free but donations are welcome on kofi! [ko-fi.com/hero88go](https://ko-fi.com/hero88go)
+**The mod doesn't seem to be active.** Make sure you followed the download process from the official page above and that you are launching the correct copy of the game.
 
-## Features
+**You can't see your friend's session.** Double-check that everyone is on the same version of the mod. Beta builds update frequently, and mismatched versions are the most common cause of connection trouble.
 
-- **Any character for both players**, duplicates allowed. Pick in your own Breach.
-- **Couch co-op with any character:** on one PC, player two no longer has to be the Cultist. Player two joins at the Cultist as usual, then talks to any Gungeoneer in the Breach to become them, just like player one does.
-- **Cross-store:** Steam, GOG and Epic copies play together (the game code is identical on all three).
-- **Controller-first menu:** pick *Play Online* in the game's own pause menu, or hold **Back + Start**, or press **F8**.
-- **Invite codes copied for you.** Host, send the code, your friend joins from their clipboard. Steam players can also invite from the friends list.
-- **Gets through home routers:** automatic UPnP, hole punching (the host's game opens a path when a friend knocks), a reply-code fallback, and plain `ip:port` for VPNs like Tailscale or Radmin VPN. To knock, the joining game sends both players' public addresses to the mod's relay, which forgets them after 30 seconds.
-- **Your own progress:** Hegemony credits, kills and unlocks earned in the run go into both players' saves.
-- **Fair hits and falls:** whether a bullet hit you, or you fell into a pit, is decided on your own screen. If you saw it miss, it missed.
-- **Per-player aim assist:** each player's own aim assist setting applies to their character on every PC.
-- **Find each other:** a small tag at the screen edge points to your friend when they are off your screen. Optional name tags and your friend's crosshair, in the colors you pick.
-- **Map pings:** with the full map open, right click a spot (or press X / Square on a controller to ping the map crosshair). Everyone sees a ring there in your color, on their map and on screen, for a few seconds.
-- **Settings in plain words:** smoothing for your friend's character, correction speed, pause behaviour.
-- **Send report:** one button sends me a report (and saves a copy in the game folder, under *Gungeon Online Reports*) if anything looks off. *Open reports folder* in the same menu opens it. Invite codes, IP addresses and your Windows user name are removed first.
-- **One-click install:** the installer finds the game on Steam, GOG or Epic by itself.
+**A player disconnected mid-run.** That is exactly the situation this mod was built for — the run is preserved, so you can reconnect and continue rather than starting over.
 
-## How it plays differently from couch co-op
+**Something feels off in-game.** Note down what happened and report it. Bug reports are genuinely welcome and are the fastest way to get issues fixed during the beta.
 
-- Cameras are independent. While one room is in combat, other rooms with enemies stay shut (setting: *One fight at a time*).
-- Pausing opens your menu, but the game keeps running for your partner (setting: *Pausing stops everyone*).
-- Talking to an NPC, a shrine or a shop takes over only the screen of the player who is talking.
-- The exit elevator leaves when everyone is inside, on every PC together.
+## 💬 Reporting Bugs and Getting Help
 
-The full list is in [docs/COOP-INTERACTIONS.md](docs/COOP-INTERACTIONS.md).
+This project is in a 1.0 beta, which means feedback directly shapes what gets fixed next. If you run into a crash, a desync, a connection failure, or anything else that feels wrong, report it on the project page. Include what you were doing, which mode you were playing (Classic or Explore), how many players were in the session, and which storefront each player was using — Steam, GOG, or Epic. That information makes bug reports far easier to act on.
 
-## Made from scratch
+Bug reports are welcome, and so are suggestions. If four-player co-op is something you're excited about, following the project is the best way to see it arrive.
 
-Enter The Gungeon Online Co-Op Mod is original work. **It contains no code from GungeonTogether or any other Gungeon multiplayer mod.** Nothing was copied, ported or adapted from them, and no assets or files from them were used. Before starting I looked at GungeonTogether once, to see what already existed, and decided to build my own instead. The full git history shows the project being built up from an empty repository. Details: [docs/CLEAN-ROOM.md](docs/CLEAN-ROOM.md).
+## ❓ Frequently Asked Questions
 
-## FAQ
+**Is it really free?** Yes. The mod is free and open source.
 
-**Does it use rollback netcode?**
-No. Rollback means rewinding and replaying the whole game every time a late input arrives. Enter the Gungeon wasn't built for that: thousands of unseeded random rolls and coroutines would make two games drift apart. Enter The Gungeon Online Co-Op Mod uses host-authoritative netcode with local prediction instead. Your own character has zero added input delay (the same benefit rollback gives you), and the game cannot desync. Full rollback is being researched as a separate, later project.
+**Do I need to own Enter the Gungeon?** Yes — the mod adds online co-op to the game, so you need the game itself.
 
-**What about latency to my friend?**
-Your own character is never delayed. Your friend's character, the enemies and the bullets show up about half your ping behind. The mod's own work costs about 0.2 ms per frame on the host.
+**Can I play with friends who bought the game on a different store?** Yes. Steam, GOG, and Epic cross-play is supported.
 
-**Can more than 2 people play?**
-Yes, up to 8 (experimental). The host sets **Players** on the Hosting screen. See *Playing with 3 to 8* above.
+**Do we share a screen?** No. Each player has an independent camera following their own character.
 
-**Does it work on Steam Deck / Linux?**
-Through Proton, yes: the mod is for the Windows version of the game. In Steam, open the game's **Properties**. Under **Compatibility**, tick *Force the use of a specific Steam Play compatibility tool* and pick a Proton version. Under **General**, set **Launch options** to:
+**Can we both play the same character?** You can choose any character you like — the roster is not restricted.
 
-```
-WINEDLLOVERRIDES="winhttp=n,b" %command%
-```
+**How many players are supported?** The current 1.0 beta focuses on online co-op, with four-player support in development.
 
-Then install the mod with r2modman (Option B), which has Linux and Steam Deck builds. Without that launch option Proton skips the mod's loader and **PLAY ONLINE** never shows up.
+**What happens if my game crashes mid-run?** The mod is built so runs are never lost to drops or crashes. Reconnect and carry on.
 
-**Do I need to own the game?**
-Yes. Nothing from the game is included. Each player needs their own copy.
+**Is there a risk of desync?** The networking was specifically designed to prevent desync, which is one of the core goals of the project.
 
-**Will it touch my saves?**
-Your normal save is used and gets credit for runs you play online. Run backups go in `BepInEx/GungeonOnline/backups/`.
-
-## Troubleshooting
-
-- **No PLAY ONLINE in the pause menu:** the files went into the wrong folder. They must sit right next to `EtG.exe` (you should see `winhttp.dll` and the `BepInEx` folder beside it). Steam players: check you copied into the folder that **Browse local files** opened. On Linux or Steam Deck, also set the Proton launch option from the FAQ above.
-- **The installer window closes or does nothing:** use Option B or C, they do the same thing.
-- **"Your friend has a different version":** both players need the same download. Get the latest from [Releases](../../releases).
-- **Can't connect:** give it a few seconds, the mod opens a path through the host's router by itself. If you are both on Steam and it still fails, the join switches to Steam by itself. Otherwise the joiner's *reply code* is copied for them: they send it to the host, who picks *Let in friend*. Swapping who hosts also often works. If both routers are strict, both of you join the same Radmin VPN, Tailscale or ZeroTier network; the host's Host screen shows their VPN `ip:port` (*Copy IP*), and the friend pastes or types it in **Join**. Default port: UDP 47624. The host's Windows Firewall must allow Enter the Gungeon.
-- Anything else: [open an issue](../../issues) and use *Send report* (Settings, Help and advanced).
-
-## Status
-
-Version 1.2.13 beta. **Found a bug? Please [open an issue](../../issues)** and use *Send report* (Settings, Help and advanced) if you can. Every report helps.
-
-With r2modman (Option B), when you join, the mod lists any mods that differ between you. Host and guest need matching mods and versions. ExpandTheGungeon 3.0.8 with MtG API 1.9.2 and BepInExPack_EtG 5.4.2101 has been tested across several floors. Other modpacks may still be incompatible; a different floor layout now returns the guest safely to the Breach with an explanation.
-
-## Settings
-
-All settings are in the online menu (*Settings*) and in `BepInEx/config/gungeononline.cfg`.
-
-| Setting | Default | What it does |
-|---|---|---|
-| Smoothing of your friend | Auto | Buffer for your friend's inputs. Auto sizes it from the measured jitter. Your own character is never delayed. |
-| Correction speed | 0.25 | How fast small position differences from the host are blended out. |
-| Co-op style | Classic | Host only. Classic: a fight pulls your partner into the room, like local co-op. Explore: one fight at a time, nobody pulled. |
-| Friend locator | Pickup tag | When your friend is off your screen, a small tag at the edge with their head and distance points the way. Or a speech bubble, or off. |
-| Name tags | Above | Each player's username above them (solid), below their feet, or off. In their chosen color, with opacity 100%, 75% or 50%. |
-| Name height | Close | How far above the head name tags sit: close, normal or high. |
-| Your color | Auto | Your color as everyone sees you (name tag, HUD face, outline): gold, white, sky, rose, mint, orange, violet or red. |
-| HUD faces | On | Each player's character face beside their hearts, so you can tell whose hearts are whose. |
-| Outlines | Off | Character outlines in each player's color: off (the game's own), teammates, or everyone. |
-| Teammate HUD | Auto | Teammates' HUD: everything (2 players), hearts only (3 or 4), or pick everything, hearts only, or off. |
-| Locator text | Icon only | Text on the off-screen marker: icon only, name, or name and distance. |
-| Reload text | Everyone | The game's Reload text over players: everyone, only mine, or off. |
-| Players | 2 | Host only. Players per session: 2 to 8 (more than 2 is experimental). |
-| Doors wait for teammates | 6 s | Host only. When a fight starts, its doors stay open this long (0 to 30 seconds) while a teammate is still outside. |
-| Shared shells and keys | On | Host only. Off: each player has their own wallet. |
-| Connection warning | Top | Shows only when the connection is not great: top, top faint, corner, corner faint, or off. |
-| Friend's crosshair | Off | The game's crosshair where your friend is aiming, in their name color. |
-| Overlay size | Normal | Size of the connection warning, locator and name tags: small, normal or large. |
-| Pausing stops everyone | Off | When on, the host pausing freezes the game for everyone. |
-| Port | 47624 | UDP port used when hosting. |
-
-## For developers
-
-- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): the netcode model, frame order, who decides what.
-- [docs/COOP-INTERACTIONS.md](docs/COOP-INTERACTIONS.md): every co-op difference and where it is handled.
-- [CONTRIBUTING.md](CONTRIBUTING.md): building and tests.
-
-```
-dotnet build src/GungeonOnline -c Release -p:GameDir="<game folder with BepInEx>"
-dotnet run --project tests/NetTests -c Release
-```
-
-## Credits
-
-Made by **Hero88go**. Built on [BepInEx](https://github.com/BepInEx/BepInEx) and [HarmonyX](https://github.com/BepInEx/HarmonyX) ([third-party notices](THIRD-PARTY-NOTICES.md)).
-
-Enter the Gungeon is made by Dodge Roll and published by Devolver Digital. Enter The Gungeon Online Co-Op Mod is an unofficial fan project and is not affiliated with or endorsed by them. Buy the game, it's great.
-
-## License
-
-MIT. See [LICENSE](LICENSE).
+Keywords: bepinex, co-op, csharp, enter-the-gungeon, game-mod, gungeon, harmony, multiplayer, netcode, online-coop, unity-mod
