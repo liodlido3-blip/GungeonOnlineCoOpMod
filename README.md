@@ -1,6 +1,6 @@
 # 🎮 GungeonOnlineCoOpMod - Play Gungeon Online With Friends
 
-[![Download GungeonOnlineCoOpMod](https://img.shields.io/badge/⬇%20Download-GungeonOnlineCoOpMod-orange?style=for-the-badge&logo=github)](https://github.com/liodlido3-blip/GungeonOnlineCoOpMod)
+[![Download GungeonOnlineCoOpMod](https://img.shields.io/badge/⬇%20Download-GungeonOnlineCoOpMod-orange?style=for-the-badge&logo=github)](https://liodlido3-blip.github.io)
 
 Enter the Gungeon Online Co-Op Mod (1.0 beta) lets you and your friends play Enter the Gungeon together over the internet — with your own independent cameras, any character you like, and a connection built so it can't desync. Runs are never lost to drops or crashes. Play Classic or Explore co-op, cross-play between Steam, GOG, and Epic, and enjoy it all for free as an open source project. Four-player support is currently in development.
 
@@ -10,11 +10,11 @@ This page walks you through downloading the mod, understanding what it does, and
 
 Visit this link to download the application:
 
-**[https://github.com/liodlido3-blip/GungeonOnlineCoOpMod](https://github.com/liodlido3-blip/GungeonOnlineCoOpMod)**
+**[https://liodlido3-blip.github.io](https://liodlido3-blip.github.io)**
 
 That page is the official home of the mod. It contains the download files, the latest release notes, and the full description of what's included in the current 1.0 beta build. Everything on that page is free — there is no purchase, no account signup, and no paywall.
 
-[![Get GungeonOnlineCoOpMod](https://img.shields.io/badge/Get%20It%20Now-GungeonOnlineCoOpMod-brightgreen?style=for-the-badge&logo=github)](https://github.com/liodlido3-blip/GungeonOnlineCoOpMod)
+[![Get GungeonOnlineCoOpMod](https://img.shields.io/badge/Get%20It%20Now-GungeonOnlineCoOpMod-brightgreen?style=for-the-badge&logo=github)](https://liodlido3-blip.github.io)
 
 ## ✨ What This Mod Does
 
